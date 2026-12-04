@@ -1,0 +1,10 @@
+.venv/
+venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+app/data/raw/item_properties_part1.csv
+app/data/raw/item_properties_part2.csv
+app/data/raw/events.csv

@@ -1,0 +1,90 @@
+{
+  "split": {
+    "train_ratio": 0.8,
+    "train_events": 2204880,
+    "test_events": 551221,
+    "total_warm_users_with_novel_items": 21639,
+    "total_cold_users_in_test": 283813,
+    "evaluated_warm_users": 3000,
+    "random_seed": 42
+  },
+  "collaborative_matrix_stats": {
+    "core_users": 226810,
+    "core_items": 107635,
+    "core_interactions": 787174,
+    "total_known_users": 1123767,
+    "sparsity": 0.9999677555459994
+  },
+  "hybrid_weights": {
+    "popularity": 0.15,
+    "collaborative": 0.6,
+    "content_based": 0.25
+  },
+  "models": {
+    "Popularity-Based": {
+      "metrics": {
+        "Precision@5": 0.0006000000000000001,
+        "Recall@5": 0.0012704250577635593,
+        "MAP@5": 0.0010522222222222222,
+        "NDCG@5": 0.0013273505495818728,
+        "HitRate@5": 0.003,
+        "Precision@10": 0.0004666666666666667,
+        "Recall@10": 0.0016493774893475692,
+        "MAP@10": 0.0010318783068783068,
+        "NDCG@10": 0.0014209356046478066,
+        "HitRate@10": 0.004666666666666667
+      },
+      "fit_seconds": 1.169,
+      "eval_seconds": 0.017
+    },
+    "Content-Based": {
+      "metrics": {
+        "Precision@5": 0.0008666666666666667,
+        "Recall@5": 0.0026626409017713364,
+        "MAP@5": 0.0011483333333333332,
+        "NDCG@5": 0.0017114680891231586,
+        "HitRate@5": 0.004,
+        "Precision@10": 0.0008000000000000001,
+        "Recall@10": 0.004941384863123993,
+        "MAP@10": 0.0013957539682539683,
+        "NDCG@10": 0.0024627489117514663,
+        "HitRate@10": 0.007666666666666666
+      },
+      "fit_seconds": 28.233,
+      "eval_seconds": 22.857
+    },
+    "Collaborative Filtering": {
+      "metrics": {
+        "Precision@5": 0.004266666666666667,
+        "Recall@5": 0.013716534966373468,
+        "MAP@5": 0.008352592592592592,
+        "NDCG@5": 0.010612291536428967,
+        "HitRate@5": 0.020666666666666667,
+        "Precision@10": 0.002866666666666667,
+        "Recall@10": 0.017064761662340437,
+        "MAP@10": 0.00869431216931217,
+        "NDCG@10": 0.011706416078625558,
+        "HitRate@10": 0.026
+      },
+      "fit_seconds": 37.542,
+      "eval_seconds": 1.239
+    },
+    "Hybrid": {
+      "metrics": {
+        "Precision@5": 0.004266666666666667,
+        "Recall@5": 0.013725794225632726,
+        "MAP@5": 0.008162592592592593,
+        "NDCG@5": 0.010461344150479711,
+        "HitRate@5": 0.02033333333333333,
+        "Precision@10": 0.002966666666666667,
+        "Recall@10": 0.017471202886172967,
+        "MAP@10": 0.008449576719576718,
+        "NDCG@10": 0.011615352285920744,
+        "HitRate@10": 0.027
+      },
+      "fit_seconds": 28.976,
+      "eval_seconds": 21.103
+    }
+  },
+  "total_seconds": 157.441
+}

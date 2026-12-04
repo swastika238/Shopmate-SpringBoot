@@ -1,0 +1,50 @@
+# === Environment & Secrets ===
+.env
+*.env.local
+.env.*.local
+
+# === Python Virtual Environments & Caches ===
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+chroma_db/
+
+# === Node / React / Vite ===
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# === Java / Maven / Spring Boot ===
+target/
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+maven-output.txt
+
+# === ML Raw Datasets & Trained Binaries (>100MB GitHub limit) ===
+**/app/data/raw/events.csv
+**/app/data/raw/item_properties_part1.csv
+**/app/data/raw/item_properties_part2.csv
+**/*.joblib
+
+# === Logs, Temp & IDEs ===
+.logs/
+*.log
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db

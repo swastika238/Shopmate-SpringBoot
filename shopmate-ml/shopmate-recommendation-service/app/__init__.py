@@ -1,0 +1,1 @@
+"""ShopMate recommendation service package."""
